@@ -2472,7 +2472,7 @@
       top: 0;
       right: 0;
       z-index: 1060;
-      width: min(640px, 94vw);
+      width: min(740px, 94vw);
       height: 100vh;
       background: #ffffff;
       box-shadow: -12px 0 36px rgba(15, 23, 42, 0.18);
@@ -2543,6 +2543,13 @@
       padding-bottom: 6px;
       border-bottom: 1.5px solid var(--border);
       margin-bottom: 10px;
+    }
+
+    .wtc-sub-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin: 12px 0 6px;
     }
 
     .wtc-quote-block {
@@ -4348,98 +4355,234 @@
     </div>
 
     <div class="wtc-drawer-body">
-      <div class="note-banner teal" style="margin-top:0;">
-        <strong>核心观点：</strong>Ayedoun, Hayashi, &amp; Seta（2019）发表在教育人工智能顶刊 <em>International Journal of Artificial Intelligence in Education</em>（IJAIED）的论文指出：<strong>与其只把 AI 数字人做成纠语法的“语言考官”，不如赋予代理主动化解沟通陷阱的“交际策略（CS）”与营造温暖氛围的“情感附和（AB）”，通过“提信心 + 降焦虑”双轨并进，把解决对话困境的心理重担从学习者肩上接过来，从而显著提升二语学习者的交际意愿（WTC）</strong>。
-      </div>
-
+      <!-- 核心结论 -->
       <div>
-        <div class="wtc-sec-title">一、研究背景与核心破局点：把“排障重担”交给 AI 代理</div>
-        <p>在东亚 EFL（英语作为外语）环境中，大量学习者学了多年英语却依然不敢开口，症结不在于语法知识不足，而在于<strong>交际意愿（WTC）过低</strong>。作者指出，过去多数二语口语对话系统存在两个致命盲区：</p>
-        <ul class="wtc-list">
-          <li><strong>重认知操练、轻情感意愿：</strong>传统 CALL（计算机辅助语言学习）系统大多把语言当成纯认知技能去刷正确率，很少专门针对影响开口的情感与行为状态去设计对话代理。</li>
-          <li><strong>把“化解中断”的责任全推给学习者：</strong>二语学习者在对话中不可避免地频繁遭遇卡壳、听不懂和沟通陷阱（communication pitfalls）；在早期的无策略对话系统中，一旦发生理解断层，系统无法提供有效协助，导致对话频频卡死，反而进一步挫伤了学习者的 WTC。</li>
-        </ul>
-        <p>因此，这篇论文提出了一个非常关键的范式转向——<strong>提升代理自身的策略能力（Strategic Competence）</strong>，由数字人主动出手接住沟通困境：</p>
-        <div class="wtc-quote-block">
-          <div class="wtc-quote-en">“By enabling the ECA to make use of [CS], our idea is to enhance its own strategic competence to release learners from the challenging and WTC-inhibiting burden of resolving communication pitfalls by themselves.”</div>
-          <div class="wtc-quote-zh">（通过让具身对话代理掌握交际策略，我们的核心思路是增强代理自身的策略能力，从而将学习者从“独自解决沟通陷阱”这一极具挑战且抑制 WTC 的重担中解放出来。）</div>
+        <div class="wtc-sec-title">核心结论</div>
+        <div class="note-banner teal" style="margin-top:0;">
+          这篇论文通过提出 <strong>DiMaCA</strong> 对话管理模型并在 <strong>40 名日本大学生</strong>中开展对照实验，得出了四条核心结论：
+          <ul class="wtc-list" style="margin-bottom:0;">
+            <li><strong>双策略协同效果最佳（核心主结论）：</strong>在具身对话智能体（ECA）中同时融合<strong>交际策略（CS，解决沟通卡壳）</strong>与<strong>情感反馈（AB，提供共情安抚）</strong>，最能有效提升二语学习者的<strong>预期交流意愿（expected WTC）</strong>。相比单一策略，CS+AB 版本在“预期交流欲望”上同时显著优于仅 CS 组（<em>p</em> = 0.012, <em>d</em> = 1.17）和仅 AB 组（<em>p</em> = 0.011, <em>d</em> = 1.18）；在“预期自信心”上显著高于仅 CS 组（<em>p</em> = 0.002, <em>d</em> = 1.42）；在“预期焦虑感”上呈现低于仅 CS 组的趋势（<em>p</em> = 0.072, <em>d</em> = 0.88）。这证明仅靠让对话流畅进行并不足以激发开口意愿，必须同步提供温暖的情感支持。</li>
+            <li><strong>纯情感反馈具有反直觉的独立价值：</strong>即便系统<strong>仅配备情感反馈（AB-only）</strong>，也展现出提升 WTC 的潜力——它在“预期自信心”上反而呈现出高于“仅 CS”版本的趋势（<em>p</em> = 0.077, <em>d</em> = 1.00），且与完整版（CS+AB）没有显著差距。这印证了焦虑缓解与自信建立之间的强联动，同时也说明缺少情绪缓冲的纯纠偏反而可能让学习者感到局促、难以建立自信。</li>
+            <li><strong>主观偏好高度一致且不受耗时混淆：</strong>在跨顺序的盲测对比中，80%（32/40）的参与者更偏好 CS+AB 完整版（仅 CS 偏好率为 25%，仅 AB 为 15%），理由集中在智能体“既自然温暖，又能在卡壳时提供有效帮助”。此外，三组的交互时长无显著差异（<em>p</em> = 0.75），排除了“仅仅因为聊得久才觉得更有效”的干扰。</li>
+            <li><strong>结论的严格边界：</strong>本研究验证的是单一餐厅场景、单次体验后的<strong>自陈“预期 WTC”</strong>，证明了“具身智能体 + 交际与情感双策略”路径的可行性与潜力，但尚未证实其在长期使用下对真实 WTC 及实际外语开口频率的持续转化效果。</li>
+          </ul>
         </div>
       </div>
 
+      <!-- 一、理论脉络与问题定义 -->
       <div>
-        <div class="wtc-sec-title">二、核心理论架构：DiMaCA 双轨对话管理模型</div>
-        <p>依托 MacIntyre 等人（1998）的 WTC 模型——即“低交际焦虑 + 足够的自我感知交际能力（信心）= 高 WTC”——作者构建了 <strong>DiMaCA</strong>（Dialogue Management model based on Communication strategies and Affective backchannels）双轨对话管理模型，让两套策略精准对应两个心理杠杆：</p>
+        <div class="wtc-sec-title">一、理论脉络与问题定义：论文如何把三个学科缝合在一起</div>
+        <p>这篇论文最扎实的地方在于文献综述的精准切入——作者将<strong>二语习得（SLA）</strong>、<strong>会话分析（Conversation Analysis）</strong>与<strong>口语对话系统（SDS &amp; ECA）</strong>三条原本平行的线索，收束到了同一个核心痛点上。</p>
+
+        <div class="wtc-sub-title">1. 从“输出假说”到“交流意愿（WTC）”的因果链</div>
+        <p>二语习得领域的一个共识是：仅靠听和读（输入，Input）只能发展理解能力，而口语与写作等产出能力必须依赖目标语的实际使用（输出，Output）。但现实中普遍存在“高能低产”现象——语言基础很好的人可能极度回避开口，基础薄弱的人却见缝插针地聊。决定这一分化的核心变量是 MacIntyre 等人（1998）提出的<strong>二语交流意愿（WTC）</strong>，它直接受控于三个即时心理前因：<strong>感知到的交际能力（自信心）</strong>、<strong>交流焦虑</strong>和<strong>特定情境下的交流欲望</strong>。日本（Yashima 2002）、土耳其（Öz et al. 2015）和中国（Peng 2007）的跨文化研究均验证了该模型的普适性，且高 WTC 已被实证关联到更频繁的练习、更快的交际技能提升、更主动的真实语境使用及更高的流利度。</p>
+
+        <div class="wtc-sub-title">2. 对既有教育 AI 系统的“范式批评”</div>
+        <p>作者梳理了面向语言学习的对话系统，并指出两类既有方案的盲区：</p>
+        <ul class="wtc-list">
+          <li><strong>认知/技能取向的传统辅导系统（主流）：</strong>以发音矫正系统 ARTUR 和美军伊拉克文化训练系统 Tactical Iraqi 为代表，底层遵循认知习得理论——把语言视为通过操练将“陈述性知识（语法规则）”转化为“程序性知识（流利表达）”的技能，却普遍忽视了决定学习者“愿不愿意开口”的情感与动机状态。</li>
+          <li><strong>早期尝试提升 WTC 的计算机辅助系统（少数派）：</strong>Compton（2004）的文本聊天研究发现效果极易受话题和同伴态度左右；Nakaya &amp; Murota（2013）虽引入学习者社交动态生成生活化话题，但系统只会单向提问、无法在学习者卡壳时施以援手，导致对话频频崩盘；Reinders &amp; Wattana（2014）的网络游戏环境及作者团队 2016 年的前作虽验证了模拟情境的可行性，但前作的 WTC 增益未达统计显著，说明“仅仅提供开口机会”远远不够。</li>
+        </ul>
+
+        <div class="wtc-sub-title">3. 理论迁移与“主副双通道”反转</div>
+        <p>作者引用社会代理理论（Social Agency Theory）和“计算机即社会行动者（CASA）”范式（Nass et al. 1994; Atkinson et al. 2005），论证具身对话智能体（ECA）通过语音与视觉社交线索能激发人际互动式的心理反应，从而将真实人际交往中的语言学策略迁移到人机对话中（同时也客观承认并非所有学习者都会像对待真人一样对待虚拟人）。</p>
+        <p style="margin-top:6px;">在具体策略设计上，作者借用了会话分析中的<strong>双通道理论（White 1989）</strong>，并做了一个关键的主体反转：</p>
+        <ul class="wtc-list">
+          <li><strong>主通道（Main Channel）的责任反转：</strong>传统语言学将交际策略（CS）视为学习者用来弥补词汇/语法缺口的“策略能力（strategic competence）”；但低 WTC 学习者在紧张和障碍面前根本无力自主调用策略，过多挫败会直接导致放弃对话。因此作者把使用 CS 的重担转移给智能体，让智能体主动帮学习者化解理解与表达危机，建立心理安全感与自信心。</li>
+          <li><strong>副通道（Backchannel）的情感扩展：</strong>听话者的反馈信号（backchannels）不传递新的任务内容，只传递元对话信号，具备调节话轮、修复和澄清功能，正向信号能显著建立亲和感（rapport）。作者在此基础上提炼出专门面向二语学习者情绪托底的<strong>情感反馈（AB）</strong>，用于缓解焦虑并鼓励冒险开口。</li>
+        </ul>
+      </div>
+
+      <!-- 二、DiMaCA 模型与系统工程解剖 -->
+      <div>
+        <div class="wtc-sec-title">二、DiMaCA 模型与系统工程解剖：一个状态机如何模拟“高情商兜底”</div>
+        <p>从工程视角看，这套系统是前大模型时代“意图引擎 + 规则状态机”的典型精巧设计。前端基于 <strong>Unity</strong>（支持 macOS 和 Windows），后端基于 <strong>Node.js</strong>，并接入了 <strong>Wit.ai</strong> 与 <strong>Dialogflow</strong> 两项外部语音与自然语言理解服务。</p>
+
+        <div class="wtc-sub-title">1. 为什么选用 Wit.ai / Dialogflow 的意图架构？</div>
+        <p>二语学习者不仅口音重、停顿多，表达同一含义的句式也差异极大（例如打招呼可能说 "Hey"、"Good morning" 或 "Hello"）。这两个平台既支持自动重训练语音识别器以适配非母语发音，又能直接把口语映射为结构化的 <strong>意图（Intent）+ 实体（Entities）+ 置信度分数（Confidence Score）</strong>。系统不纠结逐字语法错误，只要抓准意图且置信度达标就视为理解——代价是领域内所有可能意图都必须预先人工定义。</p>
+
+        <div class="wtc-sub-title">2. 双模块解耦与三项“对话记忆”</div>
+        <p>系统核心由<strong>对话管理器（Dialogue Manager）</strong>和<strong>多模态响应生成器（Multimodal Response Generator）</strong>构成，后者调用行为库与音频库，驱动虚拟人在发声时配合眼神注视、点头、微笑、眨眼等基础非语言动作。为保证领域无关性与可复用性，对话管理器被拆分为两个子模块，并维护三项轻量级记忆：</p>
+        <ul class="wtc-list">
+          <li><strong>DFMM（对话流管理模块）：</strong>沿用团队 2016 年成果，只负责正常业务推进——读取 <strong>XML 格式</strong>剧本，根据识别出的意图触发下一句台词及场景事件（如展示菜单、引导入座）。</li>
+          <li><strong>SMM（策略管理模块，即 DiMaCA 本体）：</strong>专门接管异常对话，只要检测到卡壳或识别偏差，控制权就留在 SMM 手中，直到危机解除才交还 DFMM。</li>
+          <li><strong>三项核心记忆：</strong>
+            <ul class="wtc-list" style="margin:4px 0 0;">
+              <li><strong>当前对话步骤（Current step）：</strong>定位剧本进度、待触发的场景事件和等待用户开口的超时阈值。</li>
+              <li><strong>系统上一轮话语（Previous utterance）：</strong>供重复、简化或母语切换策略改写使用。</li>
+              <li><strong>当前状态已触发的 CS/AB 记录：</strong>追踪同一轮卡壳中已经试过的策略，防止重复陷入死循环。</li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="wtc-sub-title">3. 9 种 CS 的筛选标准与“降级版 Guessing”</div>
+        <p>作者从 Dörnyei &amp; Scott（1997）的经典体系中筛选出 <strong>9 种 CS</strong>，标准有二：一是启发式判断其<strong>对 WTC 友好</strong>（例如直接拒绝用户提议且不给替代方案的 <code>Response reject</code> 虽然易于编程，但伤害积极性，直接剔除）；二是<strong>技术可落地</strong>。表格脚注中作者还诚实披露了一处工程妥协：语言学原版的 <strong>Guessing（猜测）</strong>需要说话者在开放空间内动态推理对方意图，而 DiMaCA 的 Guessing 只是<strong>在当前轮次预先写死的窄范围预期答案里顺势猜一个</strong>——例如服务员问“还需要别的吗？”，学习者答非所问地说“菜很好吃”（既非 Yes/No 也非菜名），系统就默认他不再点单，顺水推舟说“好的，随时叫我”以体面收场。</p>
+
+        <div class="wtc-sub-title">4. 状态机的完整判定链与兜底逻辑</div>
+        <p>作者明确表示不追求精确测量学习者的内心情绪，参考 Suleman 等人（2016）的观点，粗粒度的状态近似估计就足以让系统显得有共情力。每当收到语音或等待超时，SMM 会依据 5 个线索（是否沉默、是否检出意图、置信度是否达标、用户是否明说听不懂/不会答、系统能否在当前语境回应），按顺序排查 <strong>6 种异常状态</strong>：</p>
         <div class="table-wrap">
-          <table>
+          <table style="font-size:12.5px;">
             <thead>
               <tr>
-                <th style="width:22%;">策略维度</th>
-                <th style="width:26%;">核心功能定位</th>
-                <th style="width:30%;">典型交互表现</th>
-                <th style="width:22%;">对应的 WTC 心理杠杆</th>
+                <th style="width:10%;">排查顺序</th>
+                <th style="width:21%;">异常状态定义</th>
+                <th style="width:18%;">触发的 AB（随机抽取）</th>
+                <th style="width:27%;">触发的 CS（从难到易阶梯升级）</th>
+                <th style="width:24%;">特殊兜底逻辑</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>交际策略（CS）</strong><br><span style="font-size:11.5px;color:var(--text-muted);">Communication Strategies</span></td>
-                <td>让代理具备处理自身理解困难与学习者表达困境的能力，保障对话顺畅推进（Conversation Smoothness）</td>
-                <td>在日常场景（如餐厅点餐）对话发生卡壳、理解受阻或偏离时，主动通过引导、复述、协商等方式带用户平滑渡过沟通陷阱</td>
-                <td><strong>提升学习者的交际信心</strong><br><span class="pill teal" style="margin-top:4px;">Perceived Competence ↑</span></td>
+                <td><strong>1</strong></td>
+                <td><strong>Learner is silent</strong><br><span style="font-size:11.5px;color:var(--text-muted);">超过等待阈值无输入</span></td>
+                <td>Reassuring AB 或 Encouraging AB</td>
+                <td>先执行 <strong>Comprehension check</strong>（"Do you understand?"）</td>
+                <td>根据回答分流至 <code>Learner NUNA</code> 或 <code>Learner UNA</code>；<strong>若追问后依然沉默，系统随机假设其为 NUNA 或 UNA 并强行出招破冰</strong></td>
               </tr>
               <tr>
-                <td><strong>情感附和（AB）</strong><br><span style="font-size:11.5px;color:var(--text-muted);">Affective Backchannels</span></td>
-                <td>在对话的次要通道（Secondary Channel）中发出不带新信息、但承载元对话功能的口头或非语言反馈</td>
-                <td>传递理解、兴趣与情绪温度，包括鼓励（Encouraging）、共情体谅（Sympathetic）、安抚（Reassuring）以及短促附和、简短提问或顺手补句</td>
-                <td><strong>降低学习者的交际焦虑</strong><br><span class="pill indigo" style="margin-top:4px;">Communication Anxiety ↓</span></td>
+                <td><strong>2</strong></td>
+                <td><strong>Learner is asking for help</strong><br><span style="font-size:11.5px;color:var(--text-muted);">主动说听不懂/不知道或请求重复</span></td>
+                <td>Reassuring AB</td>
+                <td>按求助类型分流至 <em>CS</em><sub>L_NUNA</sub> 或 <em>CS</em><sub>L_UNA</sub></td>
+                <td>无需再做理解确认，直接进入对应策略池</td>
+              </tr>
+              <tr>
+                <td><strong>分流 A</strong></td>
+                <td><strong>Learner is NUNA</strong><br><span style="font-size:11.5px;color:var(--text-muted);">听不懂且答不出</span></td>
+                <td>（承接前置 AB）</td>
+                <td>1. Repetition（原样重复）<br>2. Simplification（简化短句）<br>3. Code-switching（切换母语日语）</td>
+                <td>连续卡在同一状态时逐级降低理解门槛</td>
+              </tr>
+              <tr>
+                <td><strong>分流 B</strong></td>
+                <td><strong>Learner is UNA</strong><br><span style="font-size:11.5px;color:var(--text-muted);">听懂了但不知道怎么答</span></td>
+                <td>（承接前置 AB）</td>
+                <td>1. Suggesting AP（给出答句范例，如 "one beer please"）</td>
+                <td>直接降低语言产出门槛</td>
+              </tr>
+              <tr>
+                <td><strong>3</strong></td>
+                <td><strong>Agent is NUNA</strong><br><span style="font-size:11.5px;color:var(--text-muted);">置信度过低或语音识别失败</span></td>
+                <td>Sympathetic AB<br><span style="font-size:11.5px;color:var(--text-muted);">（主动揽责致歉）</span></td>
+                <td>1. Asking repetition（请重复）<br>2. Suggesting AP（给范例）<br>3. Expressing NU（坦承没听懂）</td>
+                <td>避免冷冰冰报错，将压力转嫁到智能体自身</td>
+              </tr>
+              <tr>
+                <td><strong>4</strong></td>
+                <td><strong>Agent is UNA</strong><br><span style="font-size:11.5px;color:var(--text-muted);">识别清晰但脱离当前语境（如在餐厅问最近超市）</span></td>
+                <td>Sympathetic AB</td>
+                <td>1. Asking confirmation（确认意思）<br>2. Asking clarification（请求澄清）<br>3. Guessing（按预设选项强行推进）</td>
+                <td>最后手段靠 Guessing 防止对话死机</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>默认通路</strong></td>
+                <td><strong>以上全未触发</strong><br><span style="font-size:11.5px;color:var(--text-muted);">双方沟通成功</span></td>
+                <td><strong>Congratulatory AB</strong><br><span style="font-size:11.5px;color:var(--text-muted);">（如 "Great!", "Ah, I see!"）</span></td>
+                <td>无（移交控制权给 <strong>DFMM</strong>）</td>
+                <td>形成“开口说对即获正反馈”的强化闭环</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <div class="wtc-quote-block">
-          <div class="wtc-quote-en">“Hence, the rationale of implementing DiMaCA can be explained in terms of increasing L2 learners' confidence via CSs and reducing their level of anxiety towards communication via ABs.”</div>
-          <div class="wtc-quote-zh">（实施 DiMaCA 的核心理据可以归结为：通过交际策略提升二语学习者的信心，同时通过情感附和降低其交际焦虑。）</div>
-        </div>
-        <p>此外，作者特意选择了具身对话代理（ECA）而非纯文字聊天框，依据的是“计算机作为社会行动者”的交互心理——虚拟角色的表情、口型同步和拟人线索会让学习者将其视为真实的社会伙伴，从而放大情感附和的温暖感与沉浸感。</p>
+        <p style="margin-top:10px;">这种 <strong>“AB 随机抽取防腻味 + CS 阶梯升级降难度”</strong> 的运转机制，正是论文图 3 能把一段第一轮就冷场的对话（"Would you prefer smoking or non-smoking table?" → 沉默 → 鼓励与理解确认 → 简化句式 → 安抚并提供范例 → 揽责请重复 → 成功说出 "Non-smoking please." 并获赞）一步步救活的底层逻辑。</p>
       </div>
 
+      <!-- 三、实验设计与统计深挖 -->
       <div>
-        <div class="wtc-sec-title">三、实验设计与核心实证结论</div>
-        <p>为了验证 CS 与 AB 各自以及联合使用时的实际效果，作者在高校 EFL 环境中开展了一项对照先导研究（Pilot Study）：</p>
+        <div class="wtc-sec-title">三、实验设计与统计深挖：对抗平衡与数据背后的心理反转</div>
+        <p>作者提出两个研究问题：<strong>RQ1</strong> 检验 CS 与 AB 的不同组合中哪一种更能提升 WTC；<strong>RQ2</strong> 检验客观量表结果与学习者的主观偏好是否趋势一致。</p>
+
+        <div class="wtc-sub-title">1. 样本特征与 30 场景量表的“跨情境泛化”设计</div>
+        <p>实验招募了 <strong>40 名日本高校本硕学生</strong>（24 男 16 女），全员日语母语且无英语国家居住经历。测量采用 Matsuoka（2006）改编的经典 WTC 问卷（Cronbach α = .88，0–3 四点量表），附录 Table 9 列出的 <strong>30 个英语交际情境</strong>跨度极大——从低风险的课堂同桌练习（如“问同桌几点”），到日常互助（如“帮看不懂菜单的外国人”），再到高焦虑的公开与越洋任务（如“给美国唱片店打越洋电话订购稀缺 CD”“在全班面前脱稿讲两分钟暑假回忆”“参加母语评委打分的演讲比赛”）。也就是说，被试虽只体验了餐厅点餐一个场景，但问卷测的是他们认为长期使用该系统后，心理能量能否泛化迁移到这 30 种广义交际场景中。</p>
+
+        <div class="wtc-sub-title">2. 为什么三组人数是 20 / 10 / 10？</div>
+        <p>这一非均分结构专门服务于<strong>两阶段混合实验与对抗平衡（Counterbalancing, Howitt &amp; Cramer 2011）</strong>：</p>
         <ul class="wtc-list">
-          <li><strong>被试与任务场景：</strong>招募了 <strong>40 名日本大学生</strong>作为 EFL 学习者，在模拟日常英语对话情境（如餐厅等半脚本化任务对话场景）中与具身对话代理展开语音/对话互动。</li>
-          <li><strong>实验分组对比（3 种版本代理交互后的预期交际意愿 Expected WTC）：</strong>
-            <br>1. <strong>CS + AB 联合版</strong>：同时具备交际策略与情感附和的完整 DiMaCA 代理；
-            <br>2. <strong>仅 CS 版（CS-only）</strong>：只负责解决沟通流畅度与陷阱，不提供情感附和；
-            <br>3. <strong>仅 AB 版（AB-only）</strong>：只提供温暖的情感附和与鼓励，不配备交际排障策略。
-          </li>
+          <li><strong>阶段一（被试间设计，测 WTC 变化）：</strong>按前测的自信、焦虑、欲望分数把 40 人均衡分成 G1（CS+AB，20人）、G2（仅 CS，10人）、G3（仅 AB，10人）。所有人先和虚拟人 Jack 做跟读热身消除陌生感（Step 1），再不限时体验对应版本（Step 2），随后填写后测问卷（Step 3）。</li>
+          <li><strong>阶段二（被试内盲测，测主观偏好）：</strong>不告知系统已更换，将 G1 均分为 <strong>G1a（10人改用仅 CS）</strong> 和 <strong>G1b（10人改用仅 AB）</strong>，同时让 G2 和 G3 全部改用 <strong>CS+AB</strong>（Step 4），最后选出更偏好的版本并说明理由（Step 5）。</li>
+          <li><strong>完美消除顺序效应：</strong>在对比 <code>CS+AB vs. CS</code> 时，恰好 10 人先双后单（G1a）、10 人先单后双（G2）；对比 <code>CS+AB vs. AB</code> 时同理（G1b 与 G3 各 10 人），彻底剥离了“先入为主”或“第二遍更熟练”的干扰。</li>
         </ul>
-        <p style="margin-top:6px;"><strong>三大核心实证结论：</strong></p>
-        <ol class="wtc-list">
-          <li><strong>双轨联合效果最优：</strong>将交际策略（CS）与情感附和（AB）结合在一起，最能赋能对话代理，使学习者展现出<strong>更高的预期交际意愿（Expected WTC）</strong>。</li>
-          <li><strong>纯情感支持本身也具备独立正向价值：</strong>即便在仅使用情感附和（AB-only）的版本中，系统同样展现出在一定程度上提升学习者 WTC 的潜力——说明在二语开口这件事上，代理传递出的温暖、体谅与非评判感本身就是极强的助推器。</li>
-          <li><strong>用户主观体验印证：</strong>结合其系列研究的访谈反馈，学习者高度认可代理在“听不懂”和“说不出”时主动伸出援手的价值（<em>"appreciating the help they got from the chatbot to understand and express what they have got to say"</em>），证明这种“搭把手”的伙伴体验能有效减轻心理负担。</li>
-        </ol>
+
+        <div class="wtc-sub-title">3. 统计精算与核心心理机制反转</div>
+        <p>通过 Levene 检验确认三组方差齐性（<em>p</em> &gt; .05）后，作者采用以前测分数为协变量的单因素协方差分析（ANCOVA）与 <strong>Tukey-Kramer 事后两两检验</strong>，以此剥离三组在焦虑和欲望上的微小基线波动。完整统计结果如下：</p>
+        <div class="table-wrap">
+          <table style="font-size:12.5px;">
+            <thead>
+              <tr>
+                <th style="width:14%;">维度</th>
+                <th style="width:17%;">ANCOVA 总体检验</th>
+                <th style="width:20%;">原始前后测均值 (Pre → Post)</th>
+                <th style="width:26%;">两两比较（校正均值差 / <em>p</em> 值 / 效应量 <em>d</em>）</th>
+                <th style="width:23%;">核心解读</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td><strong>预期自信心</strong><br><span style="font-size:11.5px;color:var(--text-muted);">Confidence</span></td>
+                <td><strong>显著</strong><br><em>F</em>(2,36) = 7.139<br><em>p</em> &lt; .05</td>
+                <td><strong>G1 (CS+AB)</strong>: 1.71 → 2.38<br><strong>G2 (仅 CS)</strong>: 1.70 → 1.91<br><strong>G3 (仅 AB)</strong>: 1.69 → 2.17</td>
+                <td>• <strong>G1 vs G2</strong>: 0.46 (<em>p</em> = 0.002, <em>d</em> = 1.42)<br>• <strong>G3 vs G2</strong>: 0.32 (<em>p</em> = 0.077, <em>d</em> = 1.00)<br>• <strong>G1 vs G3</strong>: 0.14 (<em>p</em> = 0.527, <em>d</em> = 0.42)</td>
+                <td>双策略远超仅 CS；<strong>仅 AB 组反而大幅领先仅 CS 组（大效应量）</strong>，且与双策略组无显著差距</td>
+              </tr>
+              <tr>
+                <td><strong>预期焦虑感</strong><br><span style="font-size:11.5px;color:var(--text-muted);">Anxiety (越低越好)</span></td>
+                <td><strong>边缘显著</strong><br><em>F</em>(2,36) = 3.472<br><em>p</em> &lt; .1</td>
+                <td><strong>G1 (CS+AB)</strong>: 1.50 → 0.72<br><strong>G2 (仅 CS)</strong>: 1.32 → 0.95<br><strong>G3 (仅 AB)</strong>: 1.40 → 0.90</td>
+                <td>• <strong>G1 vs G2</strong>: 0.26 (<em>p</em> = 0.072, <em>d</em> = 0.88)<br>• <strong>G1 vs G3</strong>: 0.19 (<em>p</em> = 0.225, <em>d</em> = 0.65)<br>• <strong>G3 vs G2</strong>: 0.07 (<em>p</em> = 0.864, <em>d</em> = 0.23)</td>
+                <td>双策略组焦虑降幅最大（近乎减半），对仅 CS 组呈现大效应量边缘优势</td>
+              </tr>
+              <tr class="highlight-row-amber">
+                <td><strong>预期交流欲望</strong><br><span style="font-size:11.5px;color:var(--text-muted);">Desire</span></td>
+                <td><strong>显著</strong><br><em>F</em>(2,36) = 6.466<br><em>p</em> &lt; .05</td>
+                <td><strong>G1 (CS+AB)</strong>: 1.64 → 2.32<br><strong>G2 (仅 CS)</strong>: 1.39 → 1.75<br><strong>G3 (仅 AB)</strong>: 1.42 → 1.76</td>
+                <td>• <strong>G1 vs G2</strong>: 0.55 (<em>p</em> = 0.012, <em>d</em> = 1.17)<br>• <strong>G1 vs G3</strong>: 0.56 (<em>p</em> = 0.011, <em>d</em> = 1.18)<br>• <strong>G3 vs G2</strong>: 0.01 (<em>p</em> = 0.999, <em>d</em> = 0.01)</td>
+                <td><strong>最强的协同证据：</strong>单用 CS 或单用 AB 几乎完全打平，只有二者叠加才能把开口欲望推高一大截</td>
+              </tr>
+              <tr>
+                <td><strong>交互时长</strong><br><span style="font-size:11.5px;color:var(--text-muted);">Duration</span></td>
+                <td>无差异<br><em>F</em>(2,37) = 0.28<br><em>p</em> = 0.75</td>
+                <td>未汇报各组具体分钟数</td>
+                <td>—</td>
+                <td>排除了“聊得越久越自信”的混淆因素</td>
+              </tr>
+              <tr>
+                <td><strong>主观偏好</strong><br><span style="font-size:11.5px;color:var(--text-muted);">Phase 2</span></td>
+                <td>跨四组顺序一致</td>
+                <td><strong>CS+AB</strong>: 32/40 (80%)<br><strong>仅 CS</strong>: 5/20 (25%)<br><strong>仅 AB</strong>: 3/20 (15%)</td>
+                <td>G1a: 7 vs 3 (CS)<br>G1b: 9 vs 1 (AB)<br>G2: 8 vs 2 (CS)<br>G3: 8 vs 2 (AB)</td>
+                <td>无论先后顺序，绝大多数学习者都能敏锐感知并偏好兼具温暖与帮助的双策略版本</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:10px;">这组数据揭示了论文最值得玩味的心理机制反转：<strong>原本作者假设 CS 专攻“提自信”、AB 专攻“降焦虑”，结果在自信心上仅 AB 反超了仅 CS（<em>d</em> = 1.00）；但在最终的“交流欲望”上，仅 AB 和仅 CS 却彻底打平（<em>p</em> = 0.999），唯独 CS+AB 一骑绝尘</strong>。背后的逻辑非常清晰：没有情绪包裹的“纯纠偏”（不断冷冰冰地追问 "What do you mean?" / "I don't understand."）容易暴露学习者的窘迫、压抑自信；反过来，“光哄不帮”虽然能让人放松并感觉良好，但真卡壳时系统给不出简化句或表达范例，对话卡死同样撑不起持久的交流欲望——<strong>功能托底（CS）与情绪托底（AB）缺一不可</strong>。</p>
       </div>
 
+      <!-- 四、研究边界与局限反思 -->
       <div>
-        <div class="wtc-sec-title">四、这篇论文的历史局限与本课题创新切入点</div>
-        <p style="margin-bottom:10px;">Ayedoun 等人（2019）虽然在理念上非常超前，但受限于当时的技术条件与实验设计，留下了 4 个清晰的研究空白，恰好对应本课题的创新设计：</p>
+        <div class="wtc-sec-title">四、研究边界与局限反思</div>
+        <p style="margin-bottom:10px;">站在严格实证审稿的视角，这篇论文存在五处值得注意的局限（其中前四点作者在 Limitations 中也比较坦率地承认了）：</p>
         <div class="wtc-gap-card">
-          <strong>1. 停留在前大模型时代的“固定/半脚本场景”</strong><br>
-          系统依赖传统意图识别和预设场景（如餐厅点餐），缺乏大语言模型（LLM）时代的开放生成能力，无法绑定学习者<strong>真实、个性化的日常生活语境</strong>，容易让练习显得像在背情景剧本。
+          <strong>1. 测量构念的前后偏移（Actual WTC vs. Expected WTC）</strong><br>
+          对比 Table 4 与 Table 5 可知，前测问的是当下真实感受（如 <em>"I could do that easily"</em>），后测问的是假设性预期（如 <em>"I think I'd be able to do that easily"</em>，前提是“若以后经常和该智能体聊天”）。前后测并非完全等价的构念，叠加单次体验 3D 虚拟人的新奇效应（novelty effect）及从单一点餐场景外推至 30 个场景的乐观偏差，自陈预期尚不能等同于真实语言产出的增长。
         </div>
         <div class="wtc-gap-card">
-          <strong>2. 干预策略“一刀切”，缺乏精细颗粒度与动态退隐</strong><br>
-          2019 年的 DiMaCA 没有区分不同脚手架颗粒度（比如给关键词提示 vs. 直接给完整句子）对自主表达能力的差异化影响，也没有根据学习者状态动态调整策略强度（作者本人在 2020 年的 <em>IEEE TLT</em> 后续研究中才刚刚开始探索个性化支架与退隐机制）。
+          <strong>2. 缺失过程日志（Interaction Log）的微观剖析</strong><br>
+          论文未汇报各组实际对话轮次、语音识别错误率、6 种异常状态的分布及 CS/AB 触发频次，无法排除各组触发强度不均带来的归因误差。
         </div>
         <div class="wtc-gap-card">
-          <strong>3. 情感支持停留在浅层礼貌附和，未细分共情机制</strong><br>
-          论文中的 AB 主要是通用的鼓励、安慰和表扬，尚未深入探讨不同共情策略（如平行共情 vs. 回应式共情）以及具身非语言线索在特定高压瞬间（卡壳 vs. 说错 vs. 误解）的差异化心理效应。
+          <strong>3. AB 随机抽样与语境失配风险</strong><br>
+          作者自曝同类 AB 随机抽取可能导致语境违和（例如 Table 2 中餐厅服务员反复称呼日本大学生 <em>"dear"</em> 略显突兀），触发过密会显得刻意做作（heavy-handed），触发过少又起不到安抚效果，如何动态校准“共情密度”尚未解决。
         </div>
         <div class="wtc-gap-card">
-          <strong>4. 衡量的是事后“预期 WTC”，缺乏沉浸空间与动态过程追踪</strong><br>
-          该研究基于桌面端屏幕代理，且以事后自评的“预期 WTC”为主，尚未在更具社会临场感的空间计算/沉浸虚拟代理环境中，针对具体受阻瞬间检验支架策略与情感支持对<strong>情景 WTC、独立表达迁移及自我决定感</strong>的交互作用。
+          <strong>4. 小样本与关键对照组缺失</strong><br>
+          单策略组每组仅 10 人，统计检验力不足（导致焦虑维度虽有 <em>d</em> = 0.88 的大效应量，却只停留在 <em>p</em> = 0.072 的边缘显著）；此外实验既未设“无 CS 无 AB”空白基线组（仅口头对照 2016 年旧实验），阶段二也未让被试直接两两对比“仅 CS vs. 仅 AB”。
         </div>
+        <div class="wtc-gap-card">
+          <strong>5. 单场景规则系统天花板与细节瑕疵</strong><br>
+          目前仅支持餐厅点餐单一 XML 剧本，且对情绪的估计完全依赖超时与意图匹配，未接入面部表情等多模态信号；文中还留有一处小笔误——图 1 图注称服务员为 Peter，实验正文则全程称其为 Jack。
+        </div>
+        <p style="margin-top:12px;">整体而言，这篇论文之所以成为教育人工智能领域的经典文献，不在于其基于规则和 Wit.ai 的工程复杂度，而在于它用一套克制清晰的实验，把“外语开口恐惧”这一模糊的心理难题拆解为了可操作的对话管理设计语言：在面向二语学习者等高焦虑人群的对话智能体设计中，<strong>流畅地修补沟通断层只是及格线，用低侵入的情感附和持续消解出错耻感，才是撬动主动表达意愿的真正杠杆</strong>。</p>
       </div>
     </div>
   </aside>
