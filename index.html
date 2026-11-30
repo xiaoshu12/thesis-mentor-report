@@ -2594,6 +2594,440 @@
 
     .wtc-gap-card + .wtc-gap-card { margin-top: 8px; }
 
+    /* =========================================================
+       Thesis Overall Research Framework Diagram (fw-*)
+       ========================================================= */
+    .fw-scroll-box {
+      width: 100%;
+      overflow-x: auto;
+      padding: 4px 0;
+    }
+
+    #fw-wrapper {
+      width: 912px;
+      margin: 0 auto;
+      background-color: #FFFFFF;
+      color: #1A1A1A;
+      font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+    }
+
+    .fw-title-banner {
+      width: 100%;
+      background-color: #D9D9D9;
+      border: 1px solid #404040;
+      padding: 10px 16px;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: #1A1A1A;
+      letter-spacing: 0.5px;
+    }
+
+    #fw-grid-wrap {
+      position: relative;
+      width: 100%;
+      margin-top: 6px;
+      margin-bottom: 6px;
+    }
+
+    .fw-grid {
+      display: grid;
+      grid-template-columns: 48px 48px 1fr 96px;
+      column-gap: 6px;
+      row-gap: 6px;
+    }
+
+    .fw-col-1 { grid-column: 1; }
+    .fw-col-2 { grid-column: 2; }
+    .fw-col-3 { grid-column: 3; }
+    .fw-col-4 { grid-column: 4; }
+
+    .fw-row-1 { grid-row: 1; }
+    .fw-row-2 { grid-row: 2; }
+    .fw-row-3 { grid-row: 3; }
+    .fw-row-4 { grid-row: 4; }
+    .fw-row-5 { grid-row: 5; }
+    .fw-row-6 { grid-row: 6; }
+
+    .fw-span-analysis { grid-row: 2 / 6; }
+    .fw-span-empirical { grid-row: 4 / 6; }
+
+    .fw-stage-col {
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px 4px;
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.65;
+      color: #1A1A1A;
+    }
+
+    .fw-module-col {
+      background-color: #7F7F7F;
+      border: 1px solid #404040;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px 4px;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.55;
+      color: #FFFFFF;
+    }
+
+    .fw-method-col {
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px 4px;
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.65;
+      color: #1A1A1A;
+    }
+
+    .fw-chapter-card {
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      padding: 14px 62px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .fw-chapter-header {
+      width: 100%;
+      background-color: #D9D9D9;
+      border: 1px solid #404040;
+      padding: 6px 10px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: #1A1A1A;
+    }
+
+    .fw-grid-4 {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      column-gap: 10px;
+      align-items: stretch;
+    }
+
+    .fw-grid-4 .fw-node-box {
+      white-space: nowrap;
+      padding: 6px 4px;
+    }
+
+    .fw-grid-3 {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      column-gap: 12px;
+      align-items: stretch;
+    }
+
+    .fw-grid-2 {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      column-gap: 14px;
+      align-items: stretch;
+    }
+
+    .fw-asym-ch3 {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+    }
+    .fw-asym-ch3-left { width: 37%; display: flex; }
+    .fw-asym-ch3-right { width: 60%; display: flex; }
+
+    .fw-asym-ch6 {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+    }
+    .fw-asym-ch6-left { width: 58%; display: flex; }
+    .fw-asym-ch6-right { width: 39%; display: flex; }
+
+    .fw-node-box {
+      width: 100%;
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      padding: 6px 8px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.4;
+      color: #1A1A1A;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+    }
+
+    .fw-node-bold { font-weight: 700; }
+
+    .fw-node-sub {
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.35;
+      color: #555555;
+    }
+
+    .fw-node-dashed {
+      width: 100%;
+      background-color: #FFFFFF;
+      border: 1px dashed #595959;
+      padding: 6px 6px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.4;
+      color: #1A1A1A;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+    }
+
+    .fw-sdt-master-box {
+      width: 100%;
+      background-color: #FAFAFA;
+      border: 1.5px solid #262626;
+      padding: 8px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .fw-sdt-master-title {
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #1A1A1A;
+      text-align: center;
+    }
+
+    .fw-sdt-pills {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .fw-sdt-pill {
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      border-radius: 999px;
+      padding: 1px 12px;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.45;
+      color: #1A1A1A;
+    }
+
+    .fw-theory-col {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .fw-theory-main-box {
+      width: 100%;
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      padding: 6px 6px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #1A1A1A;
+    }
+
+    .fw-theory-sub-group {
+      width: 100%;
+      background-color: #FFFFFF;
+      border: 1px dashed #666666;
+      padding: 7px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .fw-theory-sub-item {
+      width: 100%;
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      padding: 4px 6px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.35;
+      color: #1A1A1A;
+    }
+
+    .fw-iv-box {
+      width: 100%;
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      padding: 6px 8px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+    }
+
+    .fw-iv-title {
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #1A1A1A;
+    }
+
+    .fw-iv-levels {
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.35;
+      color: #555555;
+    }
+
+    .fw-practice-module {
+      width: 100%;
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .fw-practice-module-header {
+      width: 100%;
+      background-color: #F0F0F0;
+      border-bottom: 1px solid #404040;
+      padding: 5px 8px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #1A1A1A;
+    }
+
+    .fw-practice-module-body {
+      padding: 8px;
+      display: grid;
+      column-gap: 6px;
+      align-items: stretch;
+      flex: 1;
+    }
+
+    .fw-practice-cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .fw-practice-cols-2 { grid-template-columns: repeat(2, 1fr); }
+
+    .fw-practice-sub-box {
+      width: 100%;
+      background-color: #FFFFFF;
+      border: 1px solid #404040;
+      padding: 6px 4px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.35;
+      color: #1A1A1A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .fw-eval-box { width: 240px; font-weight: 700; }
+
+    .fw-summary-banner {
+      width: 100%;
+      background-color: #D9D9D9;
+      border: 1px solid #404040;
+      padding: 9px 16px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: #1A1A1A;
+      letter-spacing: 0.5px;
+    }
+
+    .fw-figure-caption {
+      width: 100%;
+      text-align: center;
+      margin-top: 12px;
+      font-family: 'SimSun', 'Songti SC', serif;
+      font-size: 14px;
+      font-weight: 400;
+      color: #1A1A1A;
+      letter-spacing: 0.5px;
+    }
+
+    #fw-diagram-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: visible;
+      z-index: 5;
+    }
+
+    #fw-corridor-labels {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    .fw-corridor-label {
+      position: absolute;
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+      background-color: #FFFFFF;
+      border: 1px solid #888888;
+      color: #1A1A1A;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.15;
+      padding: 4px 2px;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+      transform: translate(-50%, -50%);
+    }
+
     footer {
       text-align: center;
       color: var(--text-muted);
@@ -2630,6 +3064,8 @@
       .word-viewer-shell { border: none !important; box-shadow: none !important; background: #fff !important; }
       .word-viewport { height: auto !important; overflow: visible !important; background: #fff !important; padding: 0 !important; }
       .word-paper { --doc-scale: 1 !important; width: 100% !important; box-shadow: none !important; border: none !important; padding: 0 !important; }
+      .fw-scroll-box { overflow: visible !important; }
+      .fw-title-banner, .fw-chapter-header, .fw-module-col, .fw-sdt-master-box, .fw-practice-module-header, .fw-summary-banner { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .card, .overview-card, .rq-item, .h-item, .dv-card, .sc-graph-card, .sc-inspector { box-shadow: none !important; break-inside: avoid; }
       .hero { color: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; page-break-before: auto; }
     }
@@ -2674,6 +3110,7 @@
       <div class="sub-nav-inner" id="subNavOverview">
         <span class="sub-nav-label">本页导览：</span>
         <a href="#ov-bg">课题定位</a>
+        <a href="#ov-framework">论文整体研究框架</a>
         <a href="#ov-pipeline">双实验递进架构</a>
         <a href="#ov-scenarios">贯通的3类困难情境</a>
         <a href="#ov-research">前期用户调研工具</a>
@@ -2768,10 +3205,227 @@
         </div>
       </section>
 
-      <!-- 02 交互式双实验递进架构 -->
-      <section class="section" id="ov-pipeline">
+      <!-- 02 论文整体研究框架 -->
+      <section class="section" id="ov-framework">
         <div class="section-header">
           <span class="section-num">02</span>
+          <h2 class="section-title">论文整体研究框架</h2>
+        </div>
+        <div class="card">
+          <div class="fw-scroll-box">
+            <div id="fw-wrapper">
+              <div class="fw-title-banner">基于自我决定理论的英语碎片化学习系统设计研究</div>
+
+              <div id="fw-grid-wrap">
+                <div class="fw-grid">
+                  <!-- 第 1 章 -->
+                  <div class="fw-stage-col fw-col-1 fw-row-1">发现<br />问题</div>
+                  <div class="fw-module-col fw-col-2 fw-row-1">研究<br />导入</div>
+
+                  <div class="fw-chapter-card fw-col-3 fw-row-1" id="fw-card-ch1">
+                    <div class="fw-chapter-header" id="fw-ch1-title">一、绪论</div>
+                    <div class="fw-grid-4">
+                      <div class="fw-node-box" id="fw-ch1-n1">研究背景</div>
+                      <div class="fw-node-box" id="fw-ch1-n2">研究现状</div>
+                      <div class="fw-node-box" id="fw-ch1-n3">研究目的与意义</div>
+                      <div class="fw-node-box" id="fw-ch1-n4">研究内容与方法</div>
+                    </div>
+                  </div>
+
+                  <div class="fw-method-col fw-col-4 fw-row-1">文献法</div>
+
+                  <!-- 第 2~5 章最左列纵向合并 -->
+                  <div class="fw-stage-col fw-col-1 fw-span-analysis">分析<br />问题</div>
+
+                  <!-- 第 2 章 -->
+                  <div class="fw-module-col fw-col-2 fw-row-2">理论<br />基础</div>
+
+                  <div class="fw-chapter-card fw-col-3 fw-row-2" id="fw-card-ch2">
+                    <div class="fw-chapter-header" id="fw-ch2-title">二、理论基础</div>
+
+                    <div class="fw-sdt-master-box" id="fw-sdt-master">
+                      <div class="fw-sdt-master-title">自我决定理论（SDT · 总体指导理论）</div>
+                      <div class="fw-sdt-pills">
+                        <span class="fw-sdt-pill">自主感</span>
+                        <span class="fw-sdt-pill">胜任感</span>
+                        <span class="fw-sdt-pill">关系感</span>
+                      </div>
+                    </div>
+
+                    <div class="fw-grid-3">
+                      <div class="fw-theory-col">
+                        <div class="fw-theory-main-box" id="fw-ch2-m1">情境学习理论</div>
+                        <div class="fw-theory-sub-group" id="fw-ch2-s1">
+                          <div class="fw-theory-sub-item">真实生活交际情境</div>
+                          <div class="fw-theory-sub-item">碎片化场景学习</div>
+                        </div>
+                      </div>
+                      <div class="fw-theory-col">
+                        <div class="fw-theory-main-box" id="fw-ch2-m2">支架式学习理论</div>
+                        <div class="fw-theory-sub-group" id="fw-ch2-s2">
+                          <div class="fw-theory-sub-item">帮助两难困境</div>
+                          <div class="fw-theory-sub-item">介入方式与支架力度</div>
+                        </div>
+                      </div>
+                      <div class="fw-theory-col">
+                        <div class="fw-theory-main-box" id="fw-ch2-m3">社会支持与共情理论</div>
+                        <div class="fw-theory-sub-group" id="fw-ch2-s3">
+                          <div class="fw-theory-sub-item">社会支持行为分类</div>
+                          <div class="fw-theory-sub-item">平行与回应式共情</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="fw-method-col fw-col-4 fw-row-2">文献法</div>
+
+                  <!-- 第 3 章 -->
+                  <div class="fw-module-col fw-col-2 fw-row-3">用户<br />研究</div>
+
+                  <div class="fw-chapter-card fw-col-3 fw-row-3" id="fw-card-ch3">
+                    <div class="fw-chapter-header" id="fw-ch3-title">三、日常交际场景碎片化下的英语口语用户需求研究</div>
+
+                    <div class="fw-grid-2">
+                      <div class="fw-node-box" id="fw-ch3-q1">定量研究：问卷调查</div>
+                      <div class="fw-node-box" id="fw-ch3-q2">定性研究：用户访谈与行为观察</div>
+                    </div>
+
+                    <div class="fw-node-box fw-node-bold" id="fw-ch3-core">用户模型构建与核心需求提炼</div>
+
+                    <div class="fw-asym-ch3">
+                      <div class="fw-asym-ch3-left">
+                        <div class="fw-node-dashed" id="fw-ch3-scenarios">
+                          <div>三类核心困难情境提炼</div>
+                          <div class="fw-node-sub">表达受阻 · 表达错误 · 沟通受阻</div>
+                        </div>
+                      </div>
+                      <div class="fw-asym-ch3-right">
+                        <div class="fw-node-box" id="fw-ch3-main-out">
+                          <div class="fw-node-bold">产品设计定位与功能模块转化</div>
+                          <div class="fw-node-sub">需求转化与软硬件功能规划</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="fw-method-col fw-col-4 fw-row-3">
+                    <span>问卷调查法</span>
+                    <span>访谈法</span>
+                    <span>观察法</span>
+                  </div>
+
+                  <!-- 第 4~5 章次左列纵向合并 -->
+                  <div class="fw-module-col fw-col-2 fw-span-empirical">实证<br />环节</div>
+
+                  <!-- 第 4 章 -->
+                  <div class="fw-chapter-card fw-col-3 fw-row-4" id="fw-card-ch4">
+                    <div class="fw-chapter-header" id="fw-ch4-title">四、辅助提示的介入方式与呈现形式对口语表达表现的影响</div>
+
+                    <div class="fw-grid-2">
+                      <div class="fw-iv-box" id="fw-ch4-iv1">
+                        <div class="fw-iv-title">AI 帮助介入方式</div>
+                        <div class="fw-iv-levels">主动触发 · 主动征询 · 直接介入</div>
+                      </div>
+                      <div class="fw-iv-box" id="fw-ch4-iv2">
+                        <div class="fw-iv-title">辅助提示呈现形式</div>
+                        <div class="fw-iv-levels">线索提示（Cue） · 完整示范（Model）</div>
+                      </div>
+                    </div>
+
+                    <div class="fw-node-box fw-node-bold" id="fw-ch4-exp">3（介入方式）× 2（呈现形式）混合对照实验</div>
+
+                    <div class="fw-node-box" id="fw-ch4-ana">客观口语表现定量分析</div>
+
+                    <div class="fw-node-box" id="fw-ch4-out">分情境 AI 辅助提示交互策略</div>
+                  </div>
+
+                  <div class="fw-method-col fw-col-4 fw-row-4">
+                    <span>混合</span>
+                    <span>对照实验</span>
+                  </div>
+
+                  <!-- 第 5 章 -->
+                  <div class="fw-chapter-card fw-col-3 fw-row-5" id="fw-card-ch5">
+                    <div class="fw-chapter-header" id="fw-ch5-title">五、对话智能体多模态情感支持对口语表达及体验的影响</div>
+
+                    <div class="fw-grid-2">
+                      <div class="fw-iv-box" id="fw-ch5-iv1">
+                        <div class="fw-iv-title">言语情感支持</div>
+                        <div class="fw-iv-levels">情感支持 · 尊重支持</div>
+                      </div>
+                      <div class="fw-iv-box" id="fw-ch5-iv2">
+                        <div class="fw-iv-title">非语言共情表达</div>
+                        <div class="fw-iv-levels">平行共情 · 回应式共情</div>
+                      </div>
+                    </div>
+
+                    <div class="fw-node-box fw-node-bold" id="fw-ch5-exp">2（言语支持）× 2（非语言共情）混合对照实验</div>
+
+                    <div class="fw-node-box" id="fw-ch5-ana">主观体验定量分析与访谈</div>
+
+                    <div class="fw-node-box" id="fw-ch5-out">分情境对话智能体多模态情感支持策略</div>
+                  </div>
+
+                  <div class="fw-method-col fw-col-4 fw-row-5">
+                    <span>混合对照实验</span>
+                    <span>访谈法</span>
+                  </div>
+
+                  <!-- 第 6 章 -->
+                  <div class="fw-stage-col fw-col-1 fw-row-6">解决<br />问题</div>
+                  <div class="fw-module-col fw-col-2 fw-row-6">设计<br />实践<br />与<br />设计<br />评估</div>
+
+                  <div class="fw-chapter-card fw-col-3 fw-row-6" id="fw-card-ch6">
+                    <div class="fw-chapter-header" id="fw-ch6-title">六、交际场景碎片化的英语口语学习系统设计实践</div>
+
+                    <div class="fw-node-box" id="fw-ch6-strategy">产品整体策略与服务流程设计</div>
+
+                    <div class="fw-asym-ch6">
+                      <div class="fw-asym-ch6-left">
+                        <div class="fw-practice-module" id="fw-ch6-soft">
+                          <div class="fw-practice-module-header">空间软件系统设计</div>
+                          <div class="fw-practice-module-body fw-practice-cols-3">
+                            <div class="fw-practice-sub-box">信息架构与<br />功能模块</div>
+                            <div class="fw-practice-sub-box">空间交互<br />流程设计</div>
+                            <div class="fw-practice-sub-box">视觉规范与<br />核心界面</div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="fw-asym-ch6-right">
+                        <div class="fw-practice-module" id="fw-ch6-hard">
+                          <div class="fw-practice-module-header">随身硬件产品设计</div>
+                          <div class="fw-practice-module-body fw-practice-cols-2">
+                            <div class="fw-practice-sub-box">外观形态与<br />CMF设计</div>
+                            <div class="fw-practice-sub-box">结构尺寸与<br />技术方案</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="fw-node-box fw-eval-box" id="fw-ch6-eval">设计评估与验证</div>
+                  </div>
+
+                  <div class="fw-method-col fw-col-4 fw-row-6">
+                    <span>可用性测试</span>
+                    <span>专家走查</span>
+                  </div>
+                </div>
+
+                <svg id="fw-diagram-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+                <div id="fw-corridor-labels"></div>
+              </div>
+
+              <div class="fw-summary-banner">七、总结与展望</div>
+              <div class="fw-figure-caption">图 1.3 论文研究框架</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 交互式双实验递进架构 -->
+      <section class="section" id="ov-pipeline">
+        <div class="section-header">
+          <span class="section-num">03</span>
           <h2 class="section-title">双实验分层解耦与递进关系</h2>
           <button type="button" class="btn-wtc-drawer indigo" style="margin-left:auto;" onclick="openCompetenceDrawer()">胜任感双通道理论支撑（自我效能感 + 脚手架）</button>
         </div>
@@ -2817,10 +3471,10 @@
         </div>
       </section>
 
-      <!-- 03 贯通的 3 类困难情境 -->
+      <!-- 04 贯通的 3 类困难情境 -->
       <section class="section" id="ov-scenarios">
         <div class="section-header">
-          <span class="section-num">03</span>
+          <span class="section-num">04</span>
           <h2 class="section-title">贯通两个实验的三类口语表达困难情境</h2>
           <div style="margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <button type="button" class="btn-wtc-drawer" onclick="openWtcDrawer()">WTC 实证依据：Ayedoun et al. (2019)</button>
@@ -2843,10 +3497,10 @@
         </div>
       </section>
 
-      <!-- 04 前期用户调研工具入口 -->
+      <!-- 05 前期用户调研工具入口 -->
       <section class="section" id="ov-research">
         <div class="section-header">
-          <span class="section-num indigo">04</span>
+          <span class="section-num indigo">05</span>
           <h2 class="section-title">前期用户调研工具（定量问卷 + 定性访谈）</h2>
         </div>
         <div class="grid-2">
@@ -4747,6 +5401,10 @@
       document.getElementById('subNavExp2').style.display = (viewId === 'view-exp2') ? 'flex' : 'none';
 
       window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (viewId === 'view-overview' && typeof window.renderFrameworkDiagram === 'function') {
+        requestAnimationFrame(() => window.renderFrameworkDiagram());
+        setTimeout(() => window.renderFrameworkDiagram(), 60);
+      }
       if (viewId === 'view-scenarios' && typeof window.drawScenarioGraphEdges === 'function') {
         requestAnimationFrame(() => window.drawScenarioGraphEdges());
         setTimeout(() => window.drawScenarioGraphEdges(), 60);
@@ -6210,6 +6868,295 @@
       } else {
         initScenarioModule();
       }
+    })();
+
+    /* ========================
+       10. Thesis Overall Research Framework Diagram SVG Renderer
+       ======================== */
+    (function () {
+      var SVG_NS = "http://www.w3.org/2000/svg";
+      var COLOR_SOLID = "#404040";
+      var COLOR_LEFT_DASH = "#555555";
+      var COLOR_RIGHT_DASH = "#404040";
+
+      function createSvgEl(tag, attrs) {
+        var el = document.createElementNS(SVG_NS, tag);
+        for (var k in attrs) {
+          if (Object.prototype.hasOwnProperty.call(attrs, k)) {
+            el.setAttribute(k, String(attrs[k]));
+          }
+        }
+        return el;
+      }
+
+      function getRelRect(id, baseRect) {
+        var el = document.getElementById(id);
+        if (!el) return null;
+        var r = el.getBoundingClientRect();
+        return {
+          left: r.left - baseRect.left,
+          right: r.right - baseRect.left,
+          top: r.top - baseRect.top,
+          bottom: r.bottom - baseRect.top,
+          width: r.width,
+          height: r.height,
+          cx: r.left - baseRect.left + r.width / 2,
+          cy: r.top - baseRect.top + r.height / 2
+        };
+      }
+
+      function drawPath(svg, d, color, dashArray, strokeWidth) {
+        var attrs = {
+          d: d,
+          fill: "none",
+          stroke: color || COLOR_SOLID,
+          "stroke-width": strokeWidth || 1.1,
+          "stroke-linejoin": "miter",
+          "stroke-linecap": "butt"
+        };
+        if (dashArray) attrs["stroke-dasharray"] = dashArray;
+        svg.appendChild(createSvgEl("path", attrs));
+      }
+
+      function drawArrowDown(svg, x, y, color) {
+        var w = 3.5, h = 6;
+        svg.appendChild(createSvgEl("polygon", {
+          points: x + "," + y + " " + (x - w) + "," + (y - h) + " " + (x + w) + "," + (y - h),
+          fill: color || COLOR_SOLID
+        }));
+      }
+
+      function drawArrowRight(svg, x, y, color) {
+        var w = 6, h = 3.5;
+        svg.appendChild(createSvgEl("polygon", {
+          points: x + "," + y + " " + (x - w) + "," + (y - h) + " " + (x - w) + "," + (y + h),
+          fill: color || COLOR_SOLID
+        }));
+      }
+
+      function drawArrowLeft(svg, x, y, color) {
+        var w = 6, h = 3.5;
+        svg.appendChild(createSvgEl("polygon", {
+          points: x + "," + y + " " + (x + w) + "," + (y - h) + " " + (x + w) + "," + (y + h),
+          fill: color || COLOR_SOLID
+        }));
+      }
+
+      function drawStraightDown(svg, fromId, toId, baseRect) {
+        var a = getRelRect(fromId, baseRect);
+        var b = getRelRect(toId, baseRect);
+        if (!a || !b) return;
+        var x = Math.round(b.cx) + 0.5;
+        var y1 = a.bottom;
+        var y2 = b.top;
+        if (y2 <= y1) return;
+        drawPath(svg, "M " + x + " " + y1 + " L " + x + " " + (y2 - 5), COLOR_SOLID, null, 1.1);
+        drawArrowDown(svg, x, y2, COLOR_SOLID);
+      }
+
+      function drawFork(svg, fromId, toIds, baseRect) {
+        var a = getRelRect(fromId, baseRect);
+        if (!a || !toIds || !toIds.length) return;
+        var targets = [];
+        for (var i = 0; i < toIds.length; i++) {
+          var t = getRelRect(toIds[i], baseRect);
+          if (t) targets.push(t);
+        }
+        if (!targets.length) return;
+
+        var startX = Math.round(a.cx) + 0.5;
+        var startY = a.bottom;
+        var minTop = targets[0].top;
+        for (var j = 1; j < targets.length; j++) {
+          if (targets[j].top < minTop) minTop = targets[j].top;
+        }
+        var midY = Math.round(startY + (minTop - startY) * 0.45) + 0.5;
+        drawPath(svg, "M " + startX + " " + startY + " L " + startX + " " + midY, COLOR_SOLID, null, 1.1);
+
+        var leftX = startX, rightX = startX;
+        for (var k = 0; k < targets.length; k++) {
+          var cx = Math.round(targets[k].cx) + 0.5;
+          if (cx < leftX) leftX = cx;
+          if (cx > rightX) rightX = cx;
+        }
+        drawPath(svg, "M " + leftX + " " + midY + " L " + rightX + " " + midY, COLOR_SOLID, null, 1.1);
+
+        for (var m = 0; m < targets.length; m++) {
+          var tx = Math.round(targets[m].cx) + 0.5;
+          var ty = targets[m].top;
+          drawPath(svg, "M " + tx + " " + midY + " L " + tx + " " + (ty - 5), COLOR_SOLID, null, 1.1);
+          drawArrowDown(svg, tx, ty, COLOR_SOLID);
+        }
+      }
+
+      function drawConverge(svg, fromIds, toId, baseRect) {
+        var b = getRelRect(toId, baseRect);
+        if (!b || !fromIds || !fromIds.length) return;
+        var sources = [];
+        for (var i = 0; i < fromIds.length; i++) {
+          var s = getRelRect(fromIds[i], baseRect);
+          if (s) sources.push(s);
+        }
+        if (!sources.length) return;
+
+        var maxBottom = sources[0].bottom;
+        for (var j = 1; j < sources.length; j++) {
+          if (sources[j].bottom > maxBottom) maxBottom = sources[j].bottom;
+        }
+        var endX = Math.round(b.cx) + 0.5;
+        var endY = b.top;
+        var midY = Math.round(maxBottom + (endY - maxBottom) * 0.5) + 0.5;
+
+        var leftX = endX, rightX = endX;
+        for (var k = 0; k < sources.length; k++) {
+          var sx = Math.round(sources[k].cx) + 0.5;
+          var sy = sources[k].bottom;
+          if (sx < leftX) leftX = sx;
+          if (sx > rightX) rightX = sx;
+          drawPath(svg, "M " + sx + " " + sy + " L " + sx + " " + midY, COLOR_SOLID, null, 1.1);
+        }
+
+        drawPath(svg, "M " + leftX + " " + midY + " L " + rightX + " " + midY, COLOR_SOLID, null, 1.1);
+        drawPath(svg, "M " + endX + " " + midY + " L " + endX + " " + (endY - 5), COLOR_SOLID, null, 1.1);
+        drawArrowDown(svg, endX, endY, COLOR_SOLID);
+      }
+
+      function addCorridorLabel(container, text, x, y) {
+        var div = document.createElement("div");
+        div.className = "fw-corridor-label";
+        div.textContent = text;
+        div.style.left = Math.round(x) + "px";
+        div.style.top = Math.round(y) + "px";
+        container.appendChild(div);
+      }
+
+      function drawDualCorridors(svg, labelsEl, baseRect) {
+        var rSdt = getRelRect("fw-sdt-master", baseRect);
+        var rScen = getRelRect("fw-ch3-scenarios", baseRect);
+        var rCh4Title = getRelRect("fw-ch4-title", baseRect);
+        var rCh4Exp = getRelRect("fw-ch4-exp", baseRect);
+        var rCh5Title = getRelRect("fw-ch5-title", baseRect);
+        var rCh5Exp = getRelRect("fw-ch5-exp", baseRect);
+        var rCh6Title = getRelRect("fw-ch6-title", baseRect);
+        var rCardCh4 = getRelRect("fw-card-ch4", baseRect);
+        var rCardCh5 = getRelRect("fw-card-ch5", baseRect);
+        var rCardCh6 = getRelRect("fw-card-ch6", baseRect);
+
+        if (!rSdt || !rScen || !rCh4Title || !rCh4Exp || !rCh5Title || !rCh5Exp || !rCh6Title) return;
+
+        var contentLeft = rCh4Title.left;
+        var contentRight = rCh4Title.right;
+
+        var leftTrackX = Math.round(contentLeft - 28) + 0.5;
+        var scenY = Math.round(rScen.cy) + 0.5;
+        var ch4ExpY = Math.round(rCh4Exp.cy) + 0.5;
+        var ch5ExpY = Math.round(rCh5Exp.cy) + 0.5;
+
+        drawPath(svg, "M " + rScen.left + " " + scenY + " L " + leftTrackX + " " + scenY + " L " + leftTrackX + " " + ch5ExpY, COLOR_LEFT_DASH, "4,3", 1.2);
+        drawPath(svg, "M " + leftTrackX + " " + ch4ExpY + " L " + (rCh4Exp.left - 5) + " " + ch4ExpY, COLOR_LEFT_DASH, "4,3", 1.2);
+        drawArrowRight(svg, rCh4Exp.left, ch4ExpY, COLOR_LEFT_DASH);
+        drawPath(svg, "M " + leftTrackX + " " + ch5ExpY + " L " + (rCh5Exp.left - 5) + " " + ch5ExpY, COLOR_LEFT_DASH, "4,3", 1.2);
+        drawArrowRight(svg, rCh5Exp.left, ch5ExpY, COLOR_LEFT_DASH);
+
+        addCorridorLabel(labelsEl, "三类困难情境支撑", leftTrackX, (ch4ExpY + ch5ExpY) / 2);
+
+        var rightTrackX = Math.round(contentRight + 30) + 0.5;
+        var sdtY = Math.round(rSdt.cy) + 0.5;
+        var ch4TitleY = Math.round(rCh4Title.cy) + 0.5;
+        var ch5TitleY = Math.round(rCh5Title.cy) + 0.5;
+        var ch6TitleY = Math.round(rCh6Title.cy) + 0.5;
+
+        drawPath(svg, "M " + rSdt.right + " " + sdtY + " L " + rightTrackX + " " + sdtY + " L " + rightTrackX + " " + ch6TitleY, COLOR_RIGHT_DASH, "5,3", 1.2);
+        drawPath(svg, "M " + rightTrackX + " " + ch4TitleY + " L " + (rCh4Title.right + 5) + " " + ch4TitleY, COLOR_RIGHT_DASH, "5,3", 1.2);
+        drawArrowLeft(svg, rCh4Title.right, ch4TitleY, COLOR_RIGHT_DASH);
+        drawPath(svg, "M " + rightTrackX + " " + ch5TitleY + " L " + (rCh5Title.right + 5) + " " + ch5TitleY, COLOR_RIGHT_DASH, "5,3", 1.2);
+        drawArrowLeft(svg, rCh5Title.right, ch5TitleY, COLOR_RIGHT_DASH);
+        drawPath(svg, "M " + rightTrackX + " " + ch6TitleY + " L " + (rCh6Title.right + 5) + " " + ch6TitleY, COLOR_RIGHT_DASH, "5,3", 1.2);
+        drawArrowLeft(svg, rCh6Title.right, ch6TitleY, COLOR_RIGHT_DASH);
+
+        var ch4LabelY = rCardCh4 ? (rCh4Title.bottom + rCardCh4.bottom) / 2 : (ch4TitleY + ch5TitleY) / 2;
+        var ch5LabelY = rCardCh5 ? (rCh5Title.bottom + rCardCh5.bottom) / 2 : (ch5TitleY + ch6TitleY) / 2;
+        var ch6LabelY = rCardCh6 ? (rCh6Title.bottom + rCardCh6.bottom) / 2 : ch6TitleY + 75;
+
+        addCorridorLabel(labelsEl, "信息支持→胜任感", rightTrackX, ch4LabelY);
+        addCorridorLabel(labelsEl, "情感支持→胜任感", rightTrackX, ch5LabelY);
+        addCorridorLabel(labelsEl, "SDT全局指导", rightTrackX, ch6LabelY);
+      }
+
+      function renderFrameworkDiagram() {
+        try {
+          var wrap = document.getElementById("fw-grid-wrap");
+          var svg = document.getElementById("fw-diagram-svg");
+          var labelsEl = document.getElementById("fw-corridor-labels");
+          if (!wrap || !svg || !labelsEl) return;
+
+          var baseRect = wrap.getBoundingClientRect();
+          if (!baseRect || baseRect.width === 0 || baseRect.height === 0) return;
+
+          var w = Math.ceil(baseRect.width);
+          var h = Math.ceil(baseRect.height);
+          svg.setAttribute("width", String(w));
+          svg.setAttribute("height", String(h));
+          svg.setAttribute("viewBox", "0 0 " + w + " " + h);
+          svg.innerHTML = "";
+          labelsEl.innerHTML = "";
+
+          drawFork(svg, "fw-ch1-title", ["fw-ch1-n1", "fw-ch1-n2", "fw-ch1-n3", "fw-ch1-n4"], baseRect);
+
+          drawStraightDown(svg, "fw-ch2-title", "fw-sdt-master", baseRect);
+          drawFork(svg, "fw-sdt-master", ["fw-ch2-m1", "fw-ch2-m2", "fw-ch2-m3"], baseRect);
+          drawStraightDown(svg, "fw-ch2-m1", "fw-ch2-s1", baseRect);
+          drawStraightDown(svg, "fw-ch2-m2", "fw-ch2-s2", baseRect);
+          drawStraightDown(svg, "fw-ch2-m3", "fw-ch2-s3", baseRect);
+
+          drawFork(svg, "fw-ch3-title", ["fw-ch3-q1", "fw-ch3-q2"], baseRect);
+          drawConverge(svg, ["fw-ch3-q1", "fw-ch3-q2"], "fw-ch3-core", baseRect);
+          drawFork(svg, "fw-ch3-core", ["fw-ch3-scenarios", "fw-ch3-main-out"], baseRect);
+
+          drawFork(svg, "fw-ch4-title", ["fw-ch4-iv1", "fw-ch4-iv2"], baseRect);
+          drawConverge(svg, ["fw-ch4-iv1", "fw-ch4-iv2"], "fw-ch4-exp", baseRect);
+          drawStraightDown(svg, "fw-ch4-exp", "fw-ch4-ana", baseRect);
+          drawStraightDown(svg, "fw-ch4-ana", "fw-ch4-out", baseRect);
+          drawStraightDown(svg, "fw-ch4-out", "fw-ch5-title", baseRect);
+
+          drawFork(svg, "fw-ch5-title", ["fw-ch5-iv1", "fw-ch5-iv2"], baseRect);
+          drawConverge(svg, ["fw-ch5-iv1", "fw-ch5-iv2"], "fw-ch5-exp", baseRect);
+          drawStraightDown(svg, "fw-ch5-exp", "fw-ch5-ana", baseRect);
+          drawStraightDown(svg, "fw-ch5-ana", "fw-ch5-out", baseRect);
+
+          drawStraightDown(svg, "fw-ch6-title", "fw-ch6-strategy", baseRect);
+          drawFork(svg, "fw-ch6-strategy", ["fw-ch6-soft", "fw-ch6-hard"], baseRect);
+          drawConverge(svg, ["fw-ch6-soft", "fw-ch6-hard"], "fw-ch6-eval", baseRect);
+
+          drawDualCorridors(svg, labelsEl, baseRect);
+        } catch (err) {
+          if (typeof console !== "undefined" && console.error) {
+            console.error("Framework diagram SVG render error:", err);
+          }
+        }
+      }
+
+      window.renderFrameworkDiagram = renderFrameworkDiagram;
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", renderFrameworkDiagram);
+      } else {
+        renderFrameworkDiagram();
+      }
+
+      window.addEventListener("load", renderFrameworkDiagram);
+      window.addEventListener("resize", renderFrameworkDiagram);
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(renderFrameworkDiagram).catch(function () {});
+      }
+
+      var fwWrap = document.getElementById("fw-grid-wrap");
+      if (fwWrap && typeof ResizeObserver !== "undefined") {
+        new ResizeObserver(renderFrameworkDiagram).observe(fwWrap);
+      }
+
+      setTimeout(renderFrameworkDiagram, 120);
     })();
 
   </script>
