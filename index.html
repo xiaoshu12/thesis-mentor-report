@@ -5136,28 +5136,31 @@
           <div class="seg-panel" data-group="e2-iv-group" id="e2-iv2-panel">
             <div class="sub-head">
               <h3>自变量二（IV2）：NPC 非语言共情方式（2 水平）</h3>
-              <span class="citation-chip">Stephan & Finlay (1999) · McQuiggan et al. (2008) · Robison et al. (2009) · Lisetti et al. (2013)</span>
+              <span class="citation-chip">Stephan & Finlay (1999) · McQuiggan et al. (2008) · Robison et al. (2009) · Moridis & Economides (2012) · Lisetti et al. (2013)</span>
             </div>
 
             <div class="iv-levels two-col">
               <div class="level-box" style="border-left:4px solid var(--indigo);">
-                <div class="en">Parallel Empathy · 情绪镜像 / 同频体谅</div>
-                <div class="zh">平行共情型</div>
-                <div class="desc">数字人通过面部表情与身体姿态，<strong>同步、镜像</strong>用户当下的情绪感受，传达“我感同身受，我懂你现在不容易”。<br><br><strong>典型表现：</strong>用户卡壳、尴尬、紧张时，NPC 收敛大笑，露出<strong>关切理解的神态</strong>（微微蹙眉/柔和关切眼神、轻微歪头、认真倾听的沉静姿态）。</div>
+                <div class="en">Parallel Empathy · 温和关切的同频倾听</div>
+                <div class="zh">平行共情型（同频体谅）</div>
+                <div class="desc">将平行共情界定为<strong>“温和关切的同频倾听”</strong>，而非跟着用户一起皱眉焦虑，传达“我感同身受，我懂你现在不容易”。<br><br><strong>FACS 编码与语音操纵：</strong>参考 FACS 编码，采用<strong>内眉微扬（AU1）</strong>+ 收敛大笑/嘴角平缓柔和 + <strong>轻微歪头（8°–12°）</strong>+ 缓慢单次点头 + 沉静微前倾；配<strong>稍缓、低沉温和的 TTS 语调</strong>。</div>
               </div>
 
               <div class="level-box" style="border-left:4px solid var(--teal);">
                 <div class="en">Reactive Empathy · 积极调节 / 氛围拉升</div>
-                <div class="zh">回应式共情型</div>
-                <div class="desc">数字人不跟着用户一起焦虑，而是用<strong>互补的积极表情与姿态</strong>主动拉升、改变用户当下的负面情绪状态。<br><br><strong>典型表现：</strong>用户卡壳、说错时，NPC 立刻给出<strong>明朗轻松的微笑</strong>、舒展开放的姿态和轻快点头，用正向情绪感染力打破冷场、提振信心。</div>
+                <div class="zh">回应式共情型（积极调节）</div>
+                <div class="desc">数字人不跟着用户一起焦虑，而是用互补的积极表情、姿态与语调主动拉升、改善用户当下的负面情绪状态。<br><br><strong>FACS 编码与语音操纵：</strong>参考 FACS 编码，采用<strong>舒展抬眉（AU1+AU2）</strong>+ <strong>眼角带笑的真笑（AU6+AU12）</strong>+ 正姿轻快连贯点头 + 掌心向上的开放引导手势；配<strong>轻快、略明亮上扬的 TTS 语调</strong>。</div>
               </div>
+            </div>
+
+            <div class="note-banner teal" style="margin-top:0;margin-bottom:18px;line-height:1.75;">
+              <strong>素材设计边界依据 · Moridis &amp; Economides (2012)：</strong>当学生处于紧张/恐惧状态时，如果虚拟人纯模仿负面表情和语调，会导致 <strong>57%</strong> 的学生继续被锁死在恐惧里；而加入积极的回应式调节后，恐惧停留概率直接降到 <strong>0%</strong>，<strong>83%</strong> 转为平静状态。因此，本研究依据该实证结果，将平行共情界定为<strong>“温和关切的同频倾听”</strong>，而不是“跟着用户一起皱眉焦虑”。
             </div>
 
             <!-- Interactive Scenario-specific Expression Table -->
             <div style="margin-top:16px;margin-bottom:20px;">
               <div class="sub-head" style="margin-bottom:8px;">
                 <h4 style="font-size:15px;font-weight:800;color:var(--text-main);">三类困难情境下的非语言表情与姿态对照</h4>
-                <span style="font-size:12px;color:var(--text-muted);">肉眼清晰可辨的宏观状态设计（不依赖脆弱微参数）</span>
               </div>
               <div class="table-wrap" style="margin-top:0;">
                 <table>
@@ -5222,6 +5225,21 @@
               <div class="accordion-body">
                 <strong>代表论文：</strong>McQuiggan, S. W., Robison, J. L., Phillips, R., &amp; Lester, J. C. (2008). <em>Modeling Parallel and Reactive Empathy in Virtual Agents: An Inductive Approach.</em> AAMAS 2008.<br><br>
                 <strong>核心贡献：</strong>在交互式 3D 虚拟学习环境 <em>Crystal Island</em> 中明确指出——设计共情虚拟人的核心难题之一，就是判断在特定学习情境下该用<strong>平行共情</strong>（表现出与学习者相似的理解/关切神态）还是<strong>回应式共情</strong>（表现出更积极、镇定或鼓励的状态以改善负面情绪）。团队通过人机互动数据训练出 <strong>CARE 归纳模型</strong>来预测两种共情模式的触发时机；随后 <strong>Robison et al. (2009, ACII)</strong> 进一步通过对照实验追踪了两种共情反馈对学习者情绪状态转移的差异化影响。
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-head" onclick="toggleAccordion(this)">
+                <div class="accordion-title-wrap">
+                  <span class="pill rose">情绪调节边界实证</span>
+                  <strong>Moridis &amp; Economides (2012)</strong>
+                  <span style="font-size:12.5px;color:var(--text-muted);">负面情绪镜像风险（57% 锁死恐惧）与回应式调节转化效应（83% 转为平静）</span>
+                </div>
+                <span class="accordion-arrow">▼</span>
+              </button>
+              <div class="accordion-body">
+                <strong>核心实证发现：</strong>当学生处于紧张/恐惧状态时，如果虚拟人纯模仿负面表情和语调，会导致 <strong>57%</strong> 的学生继续被锁死在恐惧里；而加入积极的回应式调节后，恐惧停留概率直接降到 <strong>0%</strong>，<strong>83%</strong> 转为平静状态。<br><br>
+                <strong>对本实验素材设计的直接依据：</strong>将<strong>平行共情</strong>严格界定为“温和关切的同频倾听”（内眉微扬 AU1、嘴角平缓柔和、轻微歪头 8°–12°、缓慢单次点头与低沉温和语调），避免“跟着用户一起皱眉焦虑”引发的负面情绪放大；同时为<strong>回应式共情</strong>（AU1+AU2 舒展抬眉、AU6+AU12 眼角带笑真笑与明亮上扬语调）提供情绪正向转化依据。
               </div>
             </div>
 
