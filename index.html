@@ -545,6 +545,97 @@
       transform: translateY(-1px);
     }
 
+    /* SDT Focus & Core Dimensions Cards */
+    .sdt-focus-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .sdt-focus-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .sdt-focus-card.teal {
+      border-top-color: var(--teal);
+    }
+
+    .sdt-focus-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .sdt-focus-head h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 0;
+    }
+
+    .sdt-focus-card.teal .sdt-focus-head h4 {
+      color: var(--teal);
+    }
+
+    .sdt-focus-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 14px;
+    }
+
+    .sdt-focus-label {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: 0.02em;
+      margin-bottom: 4px;
+    }
+
+    .sdt-focus-card.teal .sdt-focus-label,
+    .exp-focus-strip.teal .sdt-focus-label {
+      color: var(--teal);
+    }
+
+    .sdt-focus-text {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .exp-focus-strip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+    }
+
+    .exp-focus-strip.teal {
+      border-left-color: var(--teal);
+    }
+
+    .exp-focus-strip-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.65fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+
     /* Overview Cards */
     .overview-card {
       background: var(--surface);
@@ -3047,7 +3138,7 @@
     @media (max-width: 960px) {
       .hero { padding: 26px 22px; }
       .hero-meta-grid, .grid-4, .ss-grid { grid-template-columns: repeat(2, 1fr); }
-      .flow-steps, .grid-3, .iv-levels, .dilemma-grid, .matrix-layout, .pipeline-grid, .dv-grid, .grid-2 { grid-template-columns: 1fr; }
+      .flow-steps, .grid-3, .iv-levels, .dilemma-grid, .matrix-layout, .pipeline-grid, .dv-grid, .grid-2, .sdt-focus-grid, .exp-focus-strip-grid { grid-template-columns: 1fr; }
       .section-desc { margin-left: 0; width: 100%; }
       .master-tabs { width: 100%; justify-content: center; flex-wrap: wrap; }
       .word-viewport { height: 520px; padding: 14px 10px; }
@@ -3066,7 +3157,7 @@
       .word-paper { --doc-scale: 1 !important; width: 100% !important; box-shadow: none !important; border: none !important; padding: 0 !important; }
       .fw-scroll-box { overflow: visible !important; }
       .fw-title-banner, .fw-chapter-header, .fw-module-col, .fw-sdt-master-box, .fw-practice-module-header, .fw-summary-banner { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-      .card, .overview-card, .rq-item, .h-item, .dv-card, .sc-graph-card, .sc-inspector { box-shadow: none !important; break-inside: avoid; }
+      .card, .overview-card, .rq-item, .h-item, .dv-card, .sc-graph-card, .sc-inspector, .sdt-focus-card, .exp-focus-strip { box-shadow: none !important; break-inside: avoid; }
       .hero { color: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; page-break-before: auto; }
     }
   </style>
@@ -3468,6 +3559,38 @@
             <p id="pipeDesc">通过 Cody et al. (2020) 的三类介入方式（Reactive / Proactive-Permission / Proactive-Direct）与 Koedinger & Aleven (2007) 帮助两难困境下的两类呈现形式（Cue / Model），在表达受阻与表达错误两类情境下检验感知打断性、感知自主感与操作胜任感、认知负荷及无帮助独立表达准确率，筛选出既保障交互体验又利于独立迁移的最优语言帮助策略。</p>
           </div>
           <button type="button" class="btn-jump" id="pipeJumpBtn" onclick="switchMasterView('view-exp1')">进入实验一完整方案 →</button>
+        </div>
+
+        <div class="sdt-focus-grid">
+          <div class="sdt-focus-card">
+            <div class="sdt-focus-head">
+              <h4>实验一（辅助提示介入与呈现）</h4>
+              <span class="pill">SDT · 胜任感（Competence）</span>
+            </div>
+            <div class="sdt-focus-item">
+              <div class="sdt-focus-label">核心研究维度</div>
+              <p class="sdt-focus-text">交互控制体验、认知负荷与独立表达效果</p>
+            </div>
+            <div class="sdt-focus-item">
+              <div class="sdt-focus-label">SDT 中胜任感（Competence）的体现</div>
+              <p class="sdt-focus-text">语言帮助具体程度：Cue 线索提示 vs. Modeling 完整示范，紧扣“帮助两难困境（Assistance Dilemma）”，探讨不同颗粒度的脚手架如何平衡“当下顺利表达的掌控感”与“撤去辅助后的真实能力留存”。</p>
+            </div>
+          </div>
+
+          <div class="sdt-focus-card teal">
+            <div class="sdt-focus-head">
+              <h4>实验二（对话智能体多模态情感支持）</h4>
+              <span class="pill teal">SDT · 关系感 × 胜任感</span>
+            </div>
+            <div class="sdt-focus-item">
+              <div class="sdt-focus-label">核心研究维度</div>
+              <p class="sdt-focus-text">情绪体验、共情关系感知与持续使用意愿</p>
+            </div>
+            <div class="sdt-focus-item">
+              <div class="sdt-focus-label">SDT 心理需求体现</div>
+              <p class="sdt-focus-text">直接面向关系感（relatedness），同时通过情感安抚，协同稳固学习者的情境胜任感，进而共同推高二语情境性开口意愿（State WTC）与持续使用意愿。</p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -4372,6 +4495,19 @@
         </div>
       </header>
 
+      <div class="exp-focus-strip">
+        <div class="exp-focus-strip-grid">
+          <div class="sdt-focus-item">
+            <div class="sdt-focus-label">核心研究维度</div>
+            <p class="sdt-focus-text">交互控制体验、认知负荷与独立表达效果</p>
+          </div>
+          <div class="sdt-focus-item">
+            <div class="sdt-focus-label">SDT 中胜任感（Competence）的体现</div>
+            <p class="sdt-focus-text">语言帮助具体程度：Cue 线索提示 vs. Modeling 完整示范，紧扣“帮助两难困境（Assistance Dilemma）”，探讨不同颗粒度的脚手架如何平衡“当下顺利表达的掌控感”与“撤去辅助后的真实能力留存”。</p>
+          </div>
+        </div>
+      </div>
+
       <!-- E1-1 场景 -->
       <section class="section" id="e1-scenario">
         <div class="section-header">
@@ -4807,6 +4943,19 @@
           </div>
         </div>
       </header>
+
+      <div class="exp-focus-strip teal">
+        <div class="exp-focus-strip-grid">
+          <div class="sdt-focus-item">
+            <div class="sdt-focus-label">核心研究维度</div>
+            <p class="sdt-focus-text">情绪体验、共情关系感知与持续使用意愿</p>
+          </div>
+          <div class="sdt-focus-item">
+            <div class="sdt-focus-label">SDT 心理需求体现</div>
+            <p class="sdt-focus-text">直接面向关系感（relatedness），同时通过情感安抚，协同稳固学习者的情境胜任感，进而共同推高二语情境性开口意愿（State WTC）与持续使用意愿。</p>
+          </div>
+        </div>
+      </div>
 
       <!-- E2-1: 自变量与理论支撑 -->
       <section class="section" id="e2-iv">
