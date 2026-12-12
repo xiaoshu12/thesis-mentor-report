@@ -654,8 +654,8 @@
     /* Interactive Social Support 4-Dimension Explorer */
     .ss-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
       margin: 14px 0;
     }
 
@@ -663,7 +663,7 @@
       background: var(--surface-soft);
       border: 1.5px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 14px 15px;
+      padding: 12px 13px;
       cursor: pointer;
       transition: all 0.2s ease;
       text-align: left;
@@ -712,6 +712,21 @@
     }
 
     .ss-detail strong { color: var(--text-main); }
+
+    .sdt-focus-card.amber { border-top-color: var(--amber); }
+    .sdt-focus-card.amber .sdt-focus-head h4,
+    .sdt-focus-card.amber .sdt-focus-label { color: var(--amber); }
+
+    .ssbc-sublist {
+      margin: 6px 0 0 18px;
+      padding: 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+    .ssbc-sublist li { margin-bottom: 5px; }
+    .ssbc-sublist li:last-child { margin-bottom: 0; }
+    .ssbc-sublist strong { color: var(--text-main); }
 
     /* Interactive Level Cards (IV1 & IV2) */
     .iv-levels {
@@ -5019,7 +5034,7 @@
               <div class="level-box" style="border-top:3px solid var(--amber);">
                 <div class="en">Esteem Support · 提振自信</div>
                 <div class="zh">尊重支持型（评价/能力鼓励）</div>
-                <div class="desc"><strong>操作子维度：</strong>能力肯定（Compliment）+ 观点/努力认同（Validation）。<br>正面肯定已完成的表达与沟通努力，提振开口自信。</div>
+                <div class="desc"><strong>操作子维度：</strong>称赞/能力肯定（Compliment）+ 认同/确认（Validation）+ 消除自责（Relief of blame）。<br>正面肯定表达努力与能力、卸下出错自责，提振开口自信。</div>
                 <div class="quote">“Good effort! You got your point across.”</div>
               </div>
 
@@ -5031,41 +5046,88 @@
               </div>
             </div>
 
-            <!-- Interactive Social Support 4-Dimension Explorer -->
+            <!-- Interactive SSBC 5-Dimension Explorer & Sub-Coding Breakdown -->
             <div style="margin-top:20px;">
               <div class="sub-head" style="margin-bottom:6px;">
-                <h4 style="font-size:15px;font-weight:800;color:var(--text-main);">理论溯源：社会支持理论（Social Support Theory）四大维度交互映射</h4>
+                <h4 style="font-size:15px;font-weight:800;color:var(--text-main);">理论溯源：SSBC 社会支持行为编码体系（Cutrona &amp; Suhr, 1992）五大支持分类</h4>
               </div>
               <p style="font-size:13.5px;color:var(--text-secondary);">
-                社会支持理论起源于 20 世纪 70 年代，核心观点是：个体通过社会关系网络获得的资源性帮助，能够有效缓冲压力并提升心理福祉。Cutrona &amp; Suhr (1992) 与 Cutrona &amp; Russell (1990) 进一步将其编码操作化，并指出<strong>不同压力情境需要匹配特定类型的支持（最优匹配模型）</strong>：
+                Cutrona &amp; Suhr (1992) 的社会支持行为编码体系（SSBC）将人际社会支持划分为五大分类，结合 Cutrona &amp; Russell (1990) 最优匹配模型，本课题从<strong>信息支持（实验一）</strong>与<strong>情感支持 / 尊重支持（实验二）</strong>实现精准干预映射：
               </p>
 
               <div class="ss-grid">
-                <button type="button" class="ss-card active" data-ss="emotional" onclick="selectSS('emotional')">
-                  <span class="pill teal ss-tag">→ 实验二 IV1 水平 1</span>
-                  <h4>情感支持</h4>
-                  <small>Emotional Support</small>
-                </button>
-                <button type="button" class="ss-card" data-ss="esteem" onclick="selectSS('esteem')">
-                  <span class="pill amber ss-tag">→ 实验二 IV1 水平 2</span>
-                  <h4>评价 / 尊重支持</h4>
-                  <small>Esteem / Appraisal</small>
-                </button>
                 <button type="button" class="ss-card" data-ss="info" onclick="selectSS('info')">
                   <span class="pill ss-tag">→ 实验一（已锁定）</span>
-                  <h4>信息支持</h4>
+                  <h4>1. 信息支持</h4>
                   <small>Informational Support</small>
                 </button>
                 <button type="button" class="ss-card" data-ss="tangible" onclick="selectSS('tangible')">
                   <span class="pill gray ss-tag">非本课题语音范畴</span>
-                  <h4>工具性支持</h4>
-                  <small>Tangible / Instrumental</small>
+                  <h4>2. 实质协助</h4>
+                  <small>Tangible Assistance</small>
+                </button>
+                <button type="button" class="ss-card active" data-ss="emotional" onclick="selectSS('emotional')">
+                  <span class="pill teal ss-tag">→ 实验二 IV1 水平 1</span>
+                  <h4>3. 情感支持</h4>
+                  <small>Emotional Support</small>
+                </button>
+                <button type="button" class="ss-card" data-ss="esteem" onclick="selectSS('esteem')">
+                  <span class="pill amber ss-tag">→ 实验二 IV1 水平 2</span>
+                  <h4>4. 尊重支持</h4>
+                  <small>Esteem Support</small>
+                </button>
+                <button type="button" class="ss-card" data-ss="network" onclick="selectSS('network')">
+                  <span class="pill gray ss-tag">非单人对话范畴</span>
+                  <h4>5. 社交网络支持</h4>
+                  <small>Network Support</small>
                 </button>
               </div>
 
               <div class="ss-detail" id="ssDetailBox">
-                <strong>情感支持（Emotional Support）：</strong>指关心、理解、倾听和共情。<em>生活示例：</em>在你难过时，朋友给你一个拥抱，安静听你倾诉。<br>
-                <strong>本课题映射（实验二 IV1 水平 1）：</strong>聚焦口语困难当下的情绪状态，以“专注倾听 + 理解共情 + 情绪降压”接住卡壳与出错时的紧张尴尬。
+                <strong>3. 情感支持（Emotional Support）：</strong>表达关心、温暖、共情与陪伴，直接缓解对方的负面情绪，不试图强行解决问题。<br>
+                <strong>本课题映射（实验二 IV1 水平 1）：</strong>靶点是“当下的情绪状态”，接住口语卡壳与出错时的紧张尴尬，不对当事人的能力或对错做评价。
+              </div>
+
+              <div class="sdt-focus-grid">
+                <div class="sdt-focus-card teal">
+                  <div class="sdt-focus-head">
+                    <h4>情感支持（Emotional Support）</h4>
+                    <span class="pill teal">靶点：当下的情绪状态</span>
+                  </div>
+                  <div class="sdt-focus-item">
+                    <div class="sdt-focus-label">核心逻辑</div>
+                    <p class="sdt-focus-text">接住对方的紧张、难过或无助，传达“我关心你、我理解你现在不容易、我陪着你”，<strong>不对当事人的能力或对错做评价</strong>。</p>
+                  </div>
+                  <div class="sdt-focus-item">
+                    <div class="sdt-focus-label">原版 SSBC 包含的具体子编码</div>
+                    <ul class="ssbc-sublist">
+                      <li><strong>理解与共情（Understanding / Empathy）：</strong>表达理解对方当下的处境或感受</li>
+                      <li><strong>同情与体谅（Sympathy）：</strong>对对方遭遇的困难表达关切与体谅</li>
+                      <li><strong>关系亲近与陪伴（Relationship）：</strong>强调彼此联结、表达“我在这里陪着你/倾听你”</li>
+                      <li><strong>宽慰与给予希望（Encouragement）：</strong>给予温和宽慰，让对方安心、看到希望</li>
+                      <li><strong>肢体关爱（Physical affection）、保密（Confidentiality）、祈祷（Prayer）</strong>（线下人际场景常见）</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="sdt-focus-card amber">
+                  <div class="sdt-focus-head">
+                    <h4>尊重支持（Esteem Support）</h4>
+                    <span class="pill amber">靶点：自我概念、自信与能力感</span>
+                  </div>
+                  <div class="sdt-focus-item">
+                    <div class="sdt-focus-label">核心逻辑</div>
+                    <p class="sdt-focus-text">直接针对当事人对自己的评价发力，传达“你有能力、你做得不错、你的想法有道理、别责怪自己”。</p>
+                  </div>
+                  <div class="sdt-focus-item">
+                    <div class="sdt-focus-label">原版 SSBC 严格限定为 3 个子编码</div>
+                    <ul class="ssbc-sublist">
+                      <li><strong>称赞/能力肯定（Compliment）：</strong>正面肯定对方的能力、努力、品质或具体表现</li>
+                      <li><strong>认同/确认（Validation）：</strong>明确同意或肯定对方的观点、判断或表达是合理的</li>
+                      <li><strong>消除自责（Relief of blame）：</strong>直接帮对方卸下内疚或自责感（例如告诉对方“出错不是你的错”）</li>
+                    </ul>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -5848,10 +5910,11 @@
        4. Exp 2 Social Support 4-Dimension Explorer
        ======================== */
     const ssData = {
-      emotional: '<strong>情感支持（Emotional Support）：</strong>指关心、理解、倾听和共情。<em>生活示例：</em>在你难过时，朋友给你一个拥抱，安静听你倾诉。<br><strong>本课题映射（实验二 IV1 水平 1）：</strong>聚焦口语困难当下的情绪状态，以“专注倾听 + 理解共情 + 情绪降压”接住卡壳与出错时的紧张尴尬。',
-      esteem: '<strong>评价 / 尊重支持（Esteem / Appraisal Support）：</strong>指提供肯定与正向反馈，帮助你进行积极的自我评估。<em>生活示例：</em>在你犹豫不决时，朋友鼓励你并告诉你“你做得很好”。<br><strong>本课题映射（实验二 IV1 水平 2）：</strong>聚焦能力肯定（Compliment）与努力认同（Validation），肯定用户已完成的表达，提振开口自信与继续交谈意愿。',
-      info: '<strong>信息支持（Informational Support）：</strong>指提供建议、知识或具体指导。<em>生活示例：</em>帮朋友查康复经验并分享，或解读一项新政策。<br><strong>本课题映射（实验一核心变量）：</strong>对应实验一中的空间悬浮 UI 语言帮助（Cue 线索提示 / Model 完整示范），在实验二中锁死最优策略作为固定控制变量。',
-      tangible: '<strong>工具性 / 物质支持（Tangible / Instrumental Support）：</strong>指提供实际的、有形的物质或行动代劳帮助。<em>生活示例：</em>家人帮你照顾孩子，或邻居在你生病时帮你买菜送药。<br><strong>本课题说明：</strong>属于现实生活物质代劳维度，在纯口语对话练习系统中不作为独立操纵变量。'
+      info: '<strong>1. 信息支持（Informational Support）：</strong>提供事实信息、具体建议、思路指导或客观反馈，帮助对方直接解决问题。<br><strong>本课题映射（实验一核心变量）：</strong>对应实验一中的空间悬浮 UI 语言帮助（Cue 线索提示 / Modeling 完整示范），在实验二中锁死最优策略作为固定控制变量。',
+      tangible: '<strong>2. 实质协助（Tangible Assistance）：</strong>直接提供物质资源、帮对方分担或代劳具体任务。<br><strong>本课题说明：</strong>属于现实生活物质资源与任务代劳维度，在纯口语对话练习系统中不作为独立操纵变量。',
+      emotional: '<strong>3. 情感支持（Emotional Support）：</strong>表达关心、温暖、共情与陪伴，直接缓解对方的负面情绪，不试图强行解决问题。<br><strong>本课题映射（实验二 IV1 水平 1）：</strong>靶点是“当下的情绪状态”，接住口语卡壳与出错时的紧张尴尬，不对当事人的能力或对错做评价。',
+      esteem: '<strong>4. 尊重支持（Esteem Support）：</strong>强化对方的自我价值感、自信心与能力信念（既能激励行动，也能安抚受挫后的自责）。<br><strong>本课题映射（实验二 IV1 水平 2）：</strong>靶点是“自我概念、自信与能力感”，通过称赞/能力肯定、认同/确认与消除自责，提振开口自信。',
+      network: '<strong>5. 社交网络支持（Network Support）：</strong>传递归属感，提醒对方处于某个社群或关系网中、并不孤单。<br><strong>本课题说明：</strong>偏向社群与多人关系网络归属，当前一对一 3D 数字人对话任务不将其作为独立操纵变量。'
     };
 
     function selectSS(key) {
